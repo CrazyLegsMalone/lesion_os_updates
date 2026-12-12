@@ -1,6 +1,6 @@
 {
   "hardware_model": "Waveshare ESP32-S3-ePaper-1.54G V2",
   "platform": "esp32-s3",
-  "version": "0.20",
-  "ota_url": "https://github.com/CrazyLegsMalone/lesion_os_updates/releases/download/waveshare-esp32-s3-epaper-1.54g-v2-v0.20/LesionOS_Waveshare_ESP32-S3-ePaper-1.54G-V2_v0.20_OTA.bin"
+  "version": "0.21",
+  "ota_url": "https://github.com/CrazyLegsMalone/lesion_os_updates/releases/download/waveshare-esp32-s3-epaper-1.54g-v2-v0.21/LesionOS_Waveshare_ESP32-S3-ePaper-1.54G-V2_v0.21_OTA.bin"
 }
